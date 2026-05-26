@@ -7,7 +7,7 @@ import javax.swing.*;
 // vi giver vores klasse "PacMan" rollen ActionListener, så når noget sker bliver en method invoked
 // i vores tilfælde bliver repaint invoked så det sker hvert 50 milisekund
 public class PacMan extends JPanel implements ActionListener, KeyListener {
-    class Block {   
+    class Block {
         int x;
         int y;
         int width;
@@ -182,15 +182,15 @@ public class PacMan extends JPanel implements ActionListener, KeyListener {
                     Block ghost = new Block(BlueGhostImage, x, y, tilesize, tilesize);
                     ghosts.add(ghost);
                 }
-                 else if (tilemapChar == 'g'){
+                else if (tilemapChar == 'g'){
                     Block ghost = new Block(GreenGhostImage, x, y, tilesize, tilesize);
                     ghosts.add(ghost);
                 }
-                 else if (tilemapChar == 'r'){
+                else if (tilemapChar == 'r'){
                     Block ghost = new Block(RedGhostImage, x, y, tilesize, tilesize);
                     ghosts.add(ghost);
                 }
-                 else if (tilemapChar == 'y'){
+                else if (tilemapChar == 'y'){
                     Block ghost = new Block(YellowGhostImage, x, y, tilesize, tilesize);
                     ghosts.add(ghost);
                 }
@@ -285,7 +285,7 @@ public class PacMan extends JPanel implements ActionListener, KeyListener {
         foods.remove(foodEaten);
 
         if (foods.isEmpty()) {
-             try {
+            try {
                 Thread.sleep(1000);
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
@@ -327,31 +327,31 @@ public class PacMan extends JPanel implements ActionListener, KeyListener {
 
     @Override
     public void keyPressed(KeyEvent e) { //System.out.println("KeyEvent: "+ e.getKeyCode());
-       if (e.getKeyCode() == KeyEvent.VK_UP || e.getKeyCode() == KeyEvent.VK_W){
+        if (e.getKeyCode() == KeyEvent.VK_UP || e.getKeyCode() == KeyEvent.VK_W){
         PacMan.updateDirection('U');
-       }
-       else if (e.getKeyCode() == KeyEvent.VK_DOWN || e.getKeyCode() == KeyEvent.VK_S){
+        }
+        else if (e.getKeyCode() == KeyEvent.VK_DOWN || e.getKeyCode() == KeyEvent.VK_S){
         PacMan.updateDirection('D');
-       }
-       else if (e.getKeyCode() == KeyEvent.VK_LEFT || e.getKeyCode() == KeyEvent.VK_A){
+        }
+        else if (e.getKeyCode() == KeyEvent.VK_LEFT || e.getKeyCode() == KeyEvent.VK_A){
         PacMan.updateDirection('L');
-       }
-       else if (e.getKeyCode() == KeyEvent.VK_RIGHT || e.getKeyCode() == KeyEvent.VK_D){
+        }
+        else if (e.getKeyCode() == KeyEvent.VK_RIGHT || e.getKeyCode() == KeyEvent.VK_D){
         PacMan.updateDirection('R');
-       }
+        }
 
-       if(PacMan.direction == 'U') {
+        if(PacMan.direction == 'U') {
         PacMan.image = PacmanUpImage;
-       }
-       else if(PacMan.direction == 'D') {
+        }
+        else if(PacMan.direction == 'D') {
         PacMan.image = PacmanDownImage;
-       }
-       else if(PacMan.direction == 'L') {
+        }
+        else if(PacMan.direction == 'L') {
         PacMan.image = PacmanLeftImage;
-       }
-       else if(PacMan.direction == 'R') {
+        }
+        else if(PacMan.direction == 'R') {
         PacMan.image = PacmanRightImage;
-       }
+        }
     }
 
     @Override
@@ -364,7 +364,7 @@ public class PacMan extends JPanel implements ActionListener, KeyListener {
             gameOver = false;
             GameLoop.start();
         }
-      
+    
     }
 
     
